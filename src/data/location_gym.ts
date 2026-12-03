@@ -73,5 +73,7 @@ export const locationsGym = [
   { "slug": "4d0b7f3e18", "state": "Quintana Roo", "club": "Misión Las Flores",     "active": true },
   { "slug": "92a6d5c8f1", "state": "Guanajuato",   "club": "Plaza Laureles",        "active": true },
   { "slug": "1e7c4b0a9d", "state": "Saltillo",     "club": "Híper Echeverría",      "active": true },
+  // 2 Dic 
+  { "slug": "q0f4qs9ct3", "state": "Nuevo León",   "club": "Casa Blanca",           "active": true },
 
 ];
